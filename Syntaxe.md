@@ -2,7 +2,7 @@
 
 ## email
 
-Le champs est vérifié avant d'insérer un nouvel utilisateur : example@example.net
+Le champs est vérifié avant d'insérer un nouvel utilisateur, il doit correspondre à la syntaxe suivante: example@example.net
 
 ## password
 
