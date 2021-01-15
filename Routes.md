@@ -21,6 +21,22 @@ La liste complète des routes disponibles est consultable sur le code dans le do
     * _email_*
 
 
+### Gestion des fichiers
+
+  * `/file/upload` : Ajoute un utilisateur en lisant les informations suivantes : 
+    * _username_* : nom d'utilisateur du nouveau compte
+    * _email_* : email du nouvel utilisateur (voir [syntaxe](https://github.com/Flones/DropBox/wiki/Syntaxe))
+    * _role_ : détermine le rôle de l'utilisateur Admin ou User(par défaut)
+
+  * `/file/edit` : Edite le fichier et enregistre la nouvel version dans la base de données : 
+    * _email_*
+    * _password_**
+
+  * `/file/delete` : Supprime un fichier de la base de données : 
+    * _email_*
+
+  * `/file/list` : Recupere les fichiers du dropbox
+    * _email_*
 
 
 _*information obligatoire_
